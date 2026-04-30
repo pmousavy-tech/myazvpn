@@ -19,3 +19,4 @@ provided as-is – конфигурация используется в мое�
 актуальная версия: [spoofskipper](https://github.com/stek29/spoofskipper)
 
 при этом какие-то компоненты (например, dnsmap), я переиспользую и там
+
